@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VerifyIt | Feedback</title>
+  <link rel="stylesheet" href="feedback.css" />
+  <link rel="stylesheet" href="navbar.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <header>
+  <nav class="navbar">
+    <div class="left-section">
+      <div class="logo">
+        <img src="asset/VerifyIt_White 3.png" alt="VerifyIt Logo" class="logo-image">
+      </div>
+      <div class="mobile-menu">
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    
+    <div class="nav-links">
+      <a href="homepage/homepage.html" class="nav-link">Home</a>
+      <a href="detaiForum/detailForum.html" class="nav-link">Detail</a>
+      <a href="debate/debate.html" class="nav-link">Debate</a>
+      <a href="detaiForum/detailForum.html" class="nav-link">Forum</a>
+    </div>
+          
+    <div class="auth-buttons">
+      <a href="landingPage.html" class="sign-in">Logout</a>
+    </div>
+  </nav>
+</header>
+
+  <div id="errorAlert" class="popup-alert" style="display: none;">
+    <div class="popup-content">
+      <div class="popup-header">
+        <strong>Failed</strong>
+        <button class="close-btn" id="closeError">&times;</button>
+      </div>
+      <p id="errorMessage">Something went wrong.</p>
+    </div>
+  </div>
+
+  <main class="hero">
+    <h1>What's your <span class="highlight-green1">feedback</span>?</h1>
+    <p class="subtitle">
+      Describe any issue. Please provide details to help us address it.
+    </p>
+
+    <form id="feedbackForm" class="feedback-form">
+      <input type="text" id="issueTitle" name="issueTitle" placeholder="Issue Title" class="input-title" />
+
+      <textarea id="issueDescription" name="issueDescription" placeholder="Describe the issue (50–80 characters)"
+        class="input-description" rows="4"></textarea>
+
+      <div class="upload-section" id="uploadSection">
+        <img src="asset/camera.svg" alt="Upload" class="camera-icon" />
+        <p id="uploadText">Add photo (optional)</p>
+        <input type="file" id="fileInput" accept="image/*" style="display:none" />
+      </div>
+
+      <button type="submit" class="feedback-btn">Send</button>
+    </form>
+
+    <div id="successMessage" class="success-message">
+      <p>
+        Thank you for submitting your issue! We appreciate you taking the time to help us improve. Our team will
+        carefully review your report and get back to you if further information is needed. Thanks again for your
+        valuable feedback!
+      </p>
+    </div>
+
+  </main>
+
+  <script src="feedback.js"></script>
+
+</body>
+
+</html>
